@@ -1,14 +1,14 @@
 # Yonatan Karniel
 
-**Software developer · Electrical engineering student**  
-Technion — Israel Institute of Technology · Haifa, Israel
+**Hardware Physical Design Engineer** · Haifa, Israel
 
-I’ve spent three years building full-stack applications with C# and .NET. At the Technion, I study digital systems and signal processing. I’m especially interested in how AI can help engineers design and verify FPGA logic.
+I’m a third-year B.Sc. student in Electrical Engineering at the Technion — Israel Institute of Technology. Alongside my studies, I work in chip physical design.
 
-### Toolbox
+I’m interested in how timing, power, and area shape a chip’s layout. I also enjoy exploring signal processing and embedded systems, especially how to get useful information from noisy sensor data.
 
-**Software**　 `C#` `.NET` `Python` `SQL` `React` `Blazor`  
-**Hardware**　`SystemVerilog` `FPGA` `RTL` `Embedded C++`
+### Tools & languages
+
+`SystemVerilog` `Embedded C++` `Python` `C#`
 
 ---
 
